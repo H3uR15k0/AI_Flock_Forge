@@ -1,20 +1,20 @@
-# SwarmForge
+# FlockForge
 
 > A portable Agent Skill that helps coding assistants coordinate real subagents and agent teams exposed by their host.
 
-SwarmForge is installed as a **Skill from this Git repository**. It gives a compatible coding assistant a reusable engineering-coordinator workflow: inspect a project, split substantial work into independent tasks, delegate to available agents, integrate their results, verify the combined changes, and report what actually happened.
+FlockForge is installed as a **Skill from this Git repository**. It gives a compatible coding assistant a reusable engineering-coordinator workflow: inspect a project, split substantial work into independent tasks, delegate to available agents, integrate their results, verify the combined changes, and report what actually happened.
 
-**The Skill is the product.** SwarmForge is not an IDE, hosted service, agent runtime, scheduler, database, or dashboard. It does not need a mandatory backend or a particular programming language.
+**The Skill is the product.** FlockForge is not an IDE, hosted service, agent runtime, scheduler, database, or dashboard. It does not need a mandatory backend or a particular programming language.
 
 ## How it works
 
 1. Install this repository as a Skill in a compatible AI host.
-2. Invoke SwarmForge for work that genuinely benefits from parallel execution.
-3. SwarmForge checks which delegation tools the current host actually exposes.
+2. Invoke FlockForge for work that genuinely benefits from parallel execution.
+3. FlockForge checks which delegation tools the current host actually exposes.
 4. It prefers the host's native subagents or agent teams and uses external integrations only when they are already configured and authorized.
 5. It assigns bounded tasks, tracks ownership and dependencies, integrates the results, and verifies the final work.
 
-When a host does not expose live delegation, SwarmForge remains useful as a single agent: it creates the task graph and ready-to-use task briefs. It never pretends that workers were started.
+When a host does not expose live delegation, FlockForge remains useful as a single agent: it creates the task graph and ready-to-use task briefs. It never pretends that workers were started.
 
 ## What it provides
 
@@ -28,7 +28,7 @@ When a host does not expose live delegation, SwarmForge remains useful as a sing
 
 ## The 500-session ambition
 
-SwarmForge is designed with a configurable target ceiling of up to **500 active worker sessions**. That is an ambition for a capable host/runtime, not a feature the Skill can manufacture.
+FlockForge is designed with a configurable target ceiling of up to **500 active worker sessions**. That is an ambition for a capable host/runtime, not a feature the Skill can manufacture.
 
 A Skill cannot create model sessions, override account or provider quotas, or supply compute. The real limit is whatever the host, provider, account, workspace, and approved budget permit. Increase concurrency in measured batches and report active sessions separately from queued tasks, completed work, and retries. See [Scaling to 500](docs/SCALING_TO_500.md).
 
@@ -45,7 +45,7 @@ The portable package can be read and installed without API keys, a database, a c
 
 Native host delegation is the default. A preconfigured MCP bridge, provider API/SDK, local CLI worker, or remote worker pool may be used only when it is actually available and authorized. Those systems are external integrations; this repository does not ship them.
 
-Do not build or deploy an external orchestrator just to install SwarmForge. See [Execution modes](docs/EXECUTION_MODES.md) and the [adapter contract](docs/ADAPTER_CONTRACT.md) only when an external integration is genuinely needed.
+Do not build or deploy an external orchestrator just to install FlockForge. See [Execution modes](docs/EXECUTION_MODES.md) and the [adapter contract](docs/ADAPTER_CONTRACT.md) only when an external integration is genuinely needed.
 
 ## Language and implementation policy
 
@@ -122,7 +122,7 @@ Read [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md) before making
 
 ## Security
 
-Do not commit credentials, private keys, tokens, or production data. See [SECURITY.md](SECURITY.md) and the [SwarmForge security model](docs/SECURITY_MODEL.md).
+Do not commit credentials, private keys, tokens, or production data. See [SECURITY.md](SECURITY.md) and the [FlockForge security model](docs/SECURITY_MODEL.md).
 
 ## License
 
